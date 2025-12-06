@@ -20,7 +20,6 @@ export default function WelcomeScreen({ onNavigate }: WelcomeScreenProps) {
           priority
         />
       </div>
-      <h1 className="text-3xl font-bold text-gray-800 mb-2">AMAN</h1>
       <p className="text-gray-600 mb-10">L'Ami qui rassure et accompagne</p>
 
       <div className="space-y-4 w-full">
